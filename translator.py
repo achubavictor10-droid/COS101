@@ -110,3 +110,16 @@ dictionaries = {
         "night": {"word": "ason", "pronunciation": "ah-sohn"},
     },
 }
+
+
+
+
+menu = {
+    "1": "igala",
+    "2": "hausa",
+    "3": "igbo",
+    "4": "yoruba",
+    "5": "benin",
+    "6": "all",
+}
+
