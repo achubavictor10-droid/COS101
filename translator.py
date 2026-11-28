@@ -155,3 +155,26 @@ while True:
         continue
 
 
+
+
+
+print()
+    while True:
+        word = (
+            input(
+                f"Enter an English word for {lang.capitalize()} (or 'back' to"
+                " switch language): "
+            )
+            .lower()
+            .strip()
+        )
+
+        if word in ("exit", "quit"):
+            print("Goodbye!")
+            exit()
+
+        if word == "back":
+            print()
+            break
+
+
