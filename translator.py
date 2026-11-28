@@ -123,3 +123,35 @@ menu = {
     "6": "all",
 }
 
+
+
+
+
+
+print("=== Nigerian 5-Language Dictionary ===")
+print("Type 'exit' at any prompt to stop.\n")
+
+while True:
+    print("Choose a language:")
+    print("1. Igala")
+    print("2. Hausa")
+    print("3. Igbo")
+    print("4. Yoruba")
+    print("5. Benin")
+    print("6. All Languages")
+
+    choice = input("Enter a number (1-6): ").lower().strip()
+
+    if choice in ("exit", "quit"):
+        print("Goodbye!")
+        break
+
+    if choice in menu:
+        lang = menu[choice]
+    elif choice in dictionaries or choice == "all":
+        lang = choice
+    else:
+        print(f"Sorry, '{choice}' is invalid. Please enter a number from 1 to 6.\n")
+        continue
+
+
