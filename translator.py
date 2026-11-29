@@ -158,7 +158,7 @@ while True:
 
 
 
-print()
+    print()
     while True:
         word = (
             input(
@@ -183,7 +183,7 @@ print()
 
 
 
-if lang == "all":
+        if lang == "all":
             if word not in dictionaries["igala"]:
                 print(f"Sorry, we don't have '{word}' in the dictionary.\n")
             else:
