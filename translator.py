@@ -178,3 +178,30 @@ print()
             break
 
 
+
+
+
+
+
+if lang == "all":
+            if word not in dictionaries["igala"]:
+                print(f"Sorry, we don't have '{word}' in the dictionary.\n")
+            else:
+                print(f"\nTranslations for '{word}':")
+                for language, words in dictionaries.items():
+                    entry = words[word]
+                    print(
+                        f"- {language.capitalize()}: {entry['word']}"
+                        f" (/{entry['pronunciation']}/)"
+                    )
+                print()
+        else:
+            if word not in dictionaries[lang]:
+                print(
+                    f"Sorry, we don't have '{word}' in the {lang.capitalize()}"
+                    " dictionary.\n"
+                )
+            else:
+                entry = dictionaries[lang][word]
+                print(f"{lang.capitalize()} word: {entry['word']}")
+                print(f"Pronunciation: /{entry['pronunciation']}/\n")
