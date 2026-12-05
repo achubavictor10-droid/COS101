@@ -215,3 +215,25 @@ word_entry = tk.Entry(
 )
 
 word_entry.pack()
+
+
+
+
+translate_button = tk.Button(
+    window,
+    text="Translate",
+    command=translate_word
+)
+
+translate_button.pack()
+
+
+result_label = tk.Label(
+    window,
+    text=""
+)
+
+result_label.pack()
+
+
+window.mainloop()
