@@ -92,15 +92,30 @@ The Nigerian Indigenous Languages Translation System demonstrates how Python and
 The project provides practical experience in Python programming, GUI development, data structures, and application development while contributing to the preservation and promotion of indigenous Nigerian languages.
 
 
-# COS101
+# Contributors
 
 
-Achuba victor ojodomo BHU/26/04/05/0016
+Name : Achuba victor ojodomo
+Matric Number :BHU/26/04/05/0016 
+Git ID : achubavictor10-droid
 
-Bayode jeremiah ayokunle BHU/26/04/05/0059
 
-Nosakhare Nathaniel Olufemi BHU/26/04/05/0019
 
-Melaye Ephraim Oluwasemilore BHU/26/04/05/0048
+Name : Bayode jeremiah ayokunle
+Matric Number  BHU/26/04/05/0059
+Git ID : bayodejeremiah122-afk
 
+Name : Nosakhare Nathaniel Olufemi
+Matric Number BHU/26/04/05/0019
+Git ID : Nosa-01
+
+
+
+Name : Melaye Ephraim Oluwasemilore
+Matric Number BHU/26/04/05/0048
+Git ID : semiloremelaye9-dot
+
+Name :Tassa Raphael Asheriyenu
+Matric Number  BHU/26/04/05/0054
+Git ID : RaphHex
 Tassa Raphael Asheriyenu  BHU/26/04/05/0054
