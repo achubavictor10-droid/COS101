@@ -174,3 +174,12 @@ def translate_word():
         return
 
     result_label.config(text="Word not available.")
+
+
+
+
+
+  window = tk.Tk()
+
+window.title("Translation System")
+window.geometry("500x250")
