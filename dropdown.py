@@ -1,4 +1,4 @@
-import tkinter as tk
+6import tkinter as tk
 from tkinter import ttk
 
 
@@ -179,7 +179,7 @@ def translate_word():
 
 
 
-  window = tk.Tk()
+window = tk.Tk()
 
 window.title("Translation System")
 window.geometry("500x250")
