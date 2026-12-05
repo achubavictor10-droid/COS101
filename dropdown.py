@@ -144,3 +144,33 @@ translations = {
         "benin": {"word": "ason", "pronunciation": "ah-sohn"},
     },
 }
+
+
+
+
+
+def translate_word():
+
+    word = word_entry.get().strip().lower()
+    language = language_box.get()
+
+    if not word:
+        result_label.config(text="Enter a word.")
+        return
+
+    if not language:
+        result_label.config(text="Select a language.")
+        return
+
+    if word in translations:
+
+        translation = translations[word][language]
+
+        result_label.config(
+            text=f"{language}: {translation['word']} "
+                 f"({translation['pronunciation']})"
+        )
+
+        return
+
+    result_label.config(text="Word not available.")
