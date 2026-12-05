@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import ttk
-
+languages =['igala','hausa','igbo','yoruba','benin']
 
 translations = {
     "come": {
